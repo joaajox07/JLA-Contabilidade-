@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JLA Serviços — Contabilidade e consultoria para empresas que querem crescer com segurança, previsibilidade e estratégia.">
+  <meta property="og:title" content="JLA Serviços | Organize. Planeje. Cresça.">
+  <meta property="og:description" content="Contabilidade e consultoria contábil para empresas que querem crescer com segurança.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23142a45'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='22' font-weight='700' fill='white' text-anchor='middle'%3EJLA%3C/text%3E%3C/svg%3E">
+  <title>JLA Serviços | Organize. Planeje. Cresça.</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container navbar">
+      <a href="#inicio" class="logo" aria-label="JLA Serviços — voltar ao início">
+        <span class="logo-cube" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="44" height="44"><path d="M24 4 44 14v20L24 44 4 34V14Z" fill="none" stroke="#142a45" stroke-width="2.5"/><path d="M24 4 44 14 24 24 4 14Z" fill="#c8a24a"/><path d="M24 24v20L4 34V14Z" fill="#142a45"/><path d="M24 24v20l20-10V14Z" fill="#e8b64c"/></svg>
+        </span>
+        <span>JLA <strong>SERVIÇOS</strong></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navMenu">☰</button>
+      <nav id="navMenu" aria-label="Navegação principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre nós</a>
+        <a href="#cases">Cases</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contato">Contato</a>
+        <a href="#contato" class="nav-button">Falar com Contador</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO — estilo CUBEevo: tipografia gigante, uma ideia por linha -->
+    <section class="hero" id="inicio">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <h1>
+            <span class="hero-line">Organize.</span>
+            <span class="hero-line">Planeje. <em>Cresça.</em></span>
+          </h1>
+          <p>Contabilidade e consultoria contábil para empresas que querem crescer com segurança, previsibilidade e estratégia.</p>
+          <div class="hero-buttons">
+            <a href="#contato" class="btn btn-gold">Solicitar Diagnóstico Gratuito</a>
+            <a href="#servicos" class="btn btn-outline">Conhecer os Serviços →</a>
+          </div>
+          <ul class="hero-trust">
+            <li>✓ Atendimento em todo o Brasil</li>
+            <li>✓ Resposta em até 24h</li>
+            <li>✓ <span id="liveLeads">0</span> solicitações já recebidas pelo site</li>
+          </ul>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="cube">
+            <svg viewBox="0 0 200 200"><path d="M100 10 190 55v90L100 190 10 145V55Z" fill="none" stroke="#142a45" stroke-width="4"/><path d="M100 10 190 55 100 100 10 55Z" fill="#c8a24a"/><path d="M100 100v90L10 145V55Z" fill="#142a45"/><path d="M100 100v90l90-45V55Z" fill="#e8b64c"/><path d="M55 32 145 77M55 77 145 32" stroke="#142a45" stroke-width="3"/></svg>
+          </div>
+          <div class="hero-mini-card"><strong id="miniLeads">0</strong><span>leads este mês</span></div>
+        </div>
+      </div>
+      <p class="scroll-hint">Role para começar ↓</p>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true"><div class="marquee-track">
+      <span>FALE COM UM CONTADOR • FALE COM UM CONTADOR • FALE COM UM CONTADOR • FALE COM UM CONTADOR • </span>
+      <span>FALE COM UM CONTADOR • FALE COM UM CONTADOR • FALE COM UM CONTADOR • FALE COM UM CONTADOR • </span>
+    </div></div>
+
+    <!-- NÚMEROS — contadores animados ao rolar -->
+    <!-- TROQUE os data-target pelos números reais da JLA antes de publicar. -->
+    <section class="section stats" id="sobre">
+      <div class="container stats-grid">
+        <div class="stat reveal"><span class="stat-number"><span class="counter" data-target="15">0</span>+</span><span class="stat-label">anos de experiência</span></div>
+        <div class="stat reveal"><span class="stat-number"><span class="counter" data-target="400">0</span>+</span><span class="stat-label">empresas atendidas</span></div>
+        <div class="stat reveal"><span class="stat-number"><span class="counter" data-target="98">0</span>%</span><span class="stat-label">clientes satisfeitos</span></div>
+      </div>
+      <div class="container about-text reveal">
+        <span class="eyebrow">QUEM SOMOS</span>
+        <h2>Mais do que contabilidade, <span>uma parceria para crescer.</span></h2>
+        <p>A JLA Serviços nasceu para oferecer soluções contábeis e administrativas com qualidade, responsabilidade e atenção às necessidades de cada cliente — simplificando processos e ajudando empresas a tomarem decisões mais seguras.</p>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section class="section services" id="servicos">
+      <div class="container">
+        <div class="section-heading reveal"><span class="eyebrow">O QUE FAZEMOS</span><h2>Nossos Serviços</h2><p>Serviços pensados para facilitar sua rotina e manter sua empresa organizada.</p></div>
+        <div class="services-grid">
+          <article class="service-card reveal"><div class="service-icon" aria-hidden="true">▤</div><h3>Contabilidade</h3><p>Gestão contábil completa, demonstrações e relatórios financeiros para PMEs.</p></article>
+          <article class="service-card reveal"><div class="service-icon" aria-hidden="true">▣</div><h3>Abertura de empresas</h3><p>Constituição, alteração e regularização. Do CNPJ ao alvará, rápido e seguro.</p></article>
+          <article class="service-card reveal"><div class="service-icon" aria-hidden="true">R$</div><h3>Gestão fiscal e tributária</h3><p>Planejamento tributário, apuração de impostos, DIRF, EFD, SPED e compliance fiscal.</p></article>
+          <article class="service-card reveal"><div class="service-icon" aria-hidden="true">♙</div><h3>Departamento pessoal</h3><p>Folha de pagamento, admissões, férias, eSocial e obrigações trabalhistas.</p></article>
+          <article class="service-card reveal"><div class="service-icon" aria-hidden="true">⌂</div><h3>Regularização empresarial</h3><p>Apoio para manter sua empresa regularizada perante os órgãos competentes.</p></article>
+          <article class="service-card reveal"><div class="service-icon" aria-hidden="true">▥</div><h3>Consultoria empresarial</h3><p>Orientação para melhorar a organização e o planejamento do seu negócio.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GRÁFICO — regra de cor: baixo = vermelho, alto = azul vivo -->
+    <section class="section chart-section">
+      <div class="container chart-grid">
+        <div class="reveal">
+          <span class="eyebrow">DESEMPENHO</span>
+          <h2>Performance mensal por serviço</h2>
+          <p>As barras crescem sozinhas quando a seção aparece. A cor segue o valor: <strong class="text-red">abaixo de R$ 20 mil, vermelho</strong>; <strong class="text-blue">acima disso, azul vivo</strong> — quanto maior, mais escuro o azul.</p>
+          <div class="legend"><span><i class="dot dot-red"></i>Baixo</span><span><i class="dot dot-blue-light"></i>Médio</span><span><i class="dot dot-blue-dark"></i>Alto desempenho</span></div>
+          <p class="chart-note">Valores de exemplo para mostrar o visual — troque pelos números reais da JLA em <code>frontend/js/script.js</code> (array <code>SAMPLE_PERFORMANCE</code>).</p>
+        </div>
+        <div class="chart-card reveal"><canvas id="serviceChart" height="260" aria-label="Gráfico de performance mensal por serviço" role="img"></canvas></div>
+      </div>
+    </section>
+
+    <!-- PROCESSO 4 PASSOS -->
+    <section class="section process">
+      <div class="container">
+        <div class="section-heading reveal"><span class="eyebrow">O PROCESSO</span><h2>Do diagnóstico à otimização, com você em cada etapa.</h2></div>
+        <div class="process-grid">
+          <article class="process-step reveal"><span>01</span><h3>Descoberta</h3><p>Diagnóstico para entender sua realidade e seus objetivos.</p></article>
+          <article class="process-step reveal"><span>02</span><h3>Estratégia</h3><p>Planejamento contábil e tributário personalizado para seu negócio.</p></article>
+          <article class="process-step reveal"><span>03</span><h3>Execução</h3><p>Implementação de processos e automações para crescer com confiança.</p></article>
+          <article class="process-step reveal"><span>04</span><h3>Otimização</h3><p>Monitoramento, análise e melhorias contínuas para escalar.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CASE + DEPOIMENTOS -->
+    <section class="section cases" id="cases">
+      <div class="container cases-grid">
+        <article class="case-card reveal">
+          <span class="eyebrow">CASE DE SUCESSO</span>
+          <h3>E-commerce cresce 120% e reduz 28% da carga tributária</h3>
+          <p>Acompanhamos a reestruturação fiscal e a automação financeira de um e-commerce. Em 12 meses, a receita cresceu e os impostos caíram com o regime tributário otimizado.</p>
+          <p><strong>Setor:</strong> E-commerce &nbsp;•&nbsp; <strong>Resultado:</strong> +120% &nbsp;•&nbsp; <strong>Economia:</strong> 28% em impostos</p>
+        </article>
+        <div class="testimonials reveal" id="testimonials">
+          <span class="eyebrow">O QUE DIZEM NOSSOS CLIENTES</span>
+          <blockquote class="testimonial active">“A JLA organizou nossa contabilidade e hoje eu sei exatamente para onde vai cada real.”<footer>— Mariana L., CEO · TechSol Ltda — ★★★★★ 5,0</footer></blockquote>
+          <blockquote class="testimonial">“Abrimos a empresa em poucos dias, sem burocracia e com tudo explicado.”<footer>— Ricardo P., Fundador · Construvale — ★★★★★ 5,0</footer></blockquote>
+          <blockquote class="testimonial">“O planejamento tributário pagou o investimento no primeiro trimestre.”<footer>— Juliana R., Diretora · Saúde+ Clínica — ★★★★★ 5,0</footer></blockquote>
+          <div class="testimonial-dots" role="tablist" aria-label="Escolher depoimento"><button class="dot-btn active" data-i="0" aria-label="Depoimento 1"></button><button class="dot-btn" data-i="1" aria-label="Depoimento 2"></button><button class="dot-btn" data-i="2" aria-label="Depoimento 3"></button></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq">
+      <div class="container faq-wrap">
+        <div class="section-heading reveal"><span class="eyebrow">DÚVIDAS FREQUENTES</span><h2>FAQ.</h2><p>Tudo o que você precisa saber antes de falar com a gente.</p></div>
+        <details class="faq-item reveal"><summary>Quanto tempo leva para abrir uma empresa?</summary><p>Depende do tipo de empresa e do município, mas com a documentação em dia o processo costuma levar poucos dias. No diagnóstico gratuito a gente te dá um prazo realista para o seu caso.</p></details>
+        <details class="faq-item reveal"><summary>Vocês atendem empresas de outros estados?</summary><p>Sim. O atendimento é remoto, em todo o Brasil, e o WhatsApp da JLA é (61) 99459-9637.</p></details>
+        <details class="faq-item reveal"><summary>Como funciona o diagnóstico gratuito?</summary><p>Você envia o formulário abaixo, a gente analisa sua situação atual e retorna em até 24h com os próximos passos — sem compromisso.</p></details>
+      </div>
+    </section>
+
+    <!-- CTA + CONTATO -->
+    <section class="section contact" id="contato">
+      <div class="container contact-grid">
+        <div class="contact-text reveal">
+          <span class="eyebrow">VAMOS CONVERSAR?</span>
+          <h2>Pronto para elevar <span>sua empresa?</span></h2>
+          <p>Fale com nosso time e receba um diagnóstico gratuito em 24h.</p>
+          <address class="contact-info">
+            <p>✉ <a href="mailto:contato@jlaservicos.com.br">contato@jlaservicos.com.br</a></p>
+            <p>☎ <a href="tel:+5561994599637">(61) 99459-9637</a></p>
+            <p>⌖ Seu endereço comercial</p>
+          </address>
+        </div>
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <h3>Solicite um atendimento</h3>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          <label for="name">Seu nome</label>
+          <input type="text" id="name" name="name" placeholder="Digite seu nome" autocomplete="name" required minlength="2" maxlength="120">
+          <p class="field-error" id="nameError"></p>
+          <label for="email">Seu e-mail</label>
+          <input type="email" id="email" name="email" placeholder="voce@empresa.com.br" autocomplete="email" required>
+          <p class="field-error" id="emailError"></p>
+          <label for="phone">Seu telefone</label>
+          <input type="tel" id="phone" name="phone" placeholder="(00) 00000-0000" autocomplete="tel" inputmode="tel" required>
+          <p class="field-error" id="phoneError"></p>
+          <label for="service">Qual serviço procura?</label>
+          <select id="service" name="service" required><option value="">Carregando serviços…</option></select>
+          <p class="field-error" id="serviceError"></p>
+          <label for="message">Mensagem</label>
+          <textarea id="message" name="message" placeholder="Conte um pouco sobre o que precisa..." rows="4" maxlength="2000"></textarea>
+          <label class="consent"><input type="checkbox" id="consentLgpd" name="consentLgpd" required><span>Autorizo o uso dos meus dados para retorno do contato, conforme a LGPD.</span></label>
+          <p class="field-error" id="consentError"></p>
+          <button type="submit" class="btn btn-gold" id="submitBtn">Enviar solicitação →</button>
+          <small>Seu pedido é salvo no nosso sistema e, se quiser, você também pode enviá-lo pelo WhatsApp na tela seguinte.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <a href="#inicio" class="logo footer-logo"><span class="logo-icon" aria-hidden="true">JLA</span><span>JLA <strong>SERVIÇOS</strong></span></a>
+      <p>© <span id="year"></span> JLA Serviços. Todos os direitos reservados.</p>
+      <a href="#inicio">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" id="whatsappFloat" href="#" aria-label="Falar no WhatsApp" hidden>✆</a>
+  <script src="js/script.js" defer></script>
+</body>
+</html>
